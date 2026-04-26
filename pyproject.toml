@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-document-intelligence"
+version = "1.0.0"
+description = "RAG-Based Document Intelligence System — semantic search and context-grounded LLM responses over private knowledge bases."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Vedh Kumar"},
+]
+
+dependencies = [
+    "langchain>=0.2.0,<0.4",
+    "langchain-openai>=0.1.0,<0.3",
+    "langchain-community>=0.2.0,<0.4",
+    "openai>=1.30.0,<2.0",
+    "faiss-cpu>=1.7.4,<2.0",
+    "fastapi>=0.111.0,<1.0",
+    "uvicorn[standard]>=0.30.0,<1.0",
+    "python-multipart>=0.0.9",
+    "python-dotenv>=1.0.0,<2.0",
+    "tiktoken>=0.7.0,<1.0",
+    "pypdf>=4.0.0,<6.0",
+    "docx2txt>=0.8",
+    "pydantic>=2.7.0,<3.0",
+    "pydantic-settings>=2.3.0,<3.0",
+    "numpy>=1.26.0,<3.0",
+    "structlog>=24.1.0,<26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "httpx>=0.27",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

@@ -1,0 +1,79 @@
+RAG Document Intelligence System — Sample Document
+===================================================
+
+Acme Corp Employee Handbook (Excerpts)
+--------------------------------------
+
+### 1. Company Overview
+
+Acme Corp was founded in 2015 with a mission to build intelligent document
+processing solutions. The company is headquartered in San Francisco, CA, and
+has regional offices in New York, London, and Bangalore. As of 2024, Acme Corp
+employs over 2,500 people across engineering, product, sales, and operations.
+
+### 2. Leave Policy
+
+All full-time employees are entitled to:
+- **20 paid vacation days** per calendar year.
+- **10 paid sick days** per calendar year.
+- **5 personal days** that do not roll over to the next year.
+- **Parental leave**: 16 weeks of paid leave for primary caregivers, 8 weeks
+  for secondary caregivers.
+
+Vacation requests must be submitted at least two weeks in advance through the
+HR portal. Approval is subject to team capacity and manager discretion.
+
+### 3. Remote Work Policy
+
+Acme Corp operates a **hybrid-first** model. Employees are expected to be in
+the office a minimum of two days per week (Tuesday and Thursday). The remaining
+days may be worked remotely. Fully remote arrangements are available for
+employees located outside a 50-mile radius of any Acme office, subject to VP
+approval.
+
+### 4. Expense Reimbursement
+
+Employees may claim reimbursement for business-related expenses including:
+- **Travel**: Flights (economy class for domestic, business class for
+  international flights exceeding 6 hours), hotels (up to $250/night), and
+  ground transportation.
+- **Meals**: Up to $75/day while traveling on company business.
+- **Equipment**: Pre-approved purchases for home office equipment up to
+  $1,500 in the first year and $500 annually thereafter.
+
+All expense claims must be submitted within 30 days of the expense date via the
+Finance portal with valid receipts attached.
+
+### 5. Performance Reviews
+
+Performance reviews are conducted semi-annually in June and December. Each
+review cycle consists of:
+1. **Self-assessment** — the employee fills out a structured reflection.
+2. **Peer feedback** — at least three peers provide 360° feedback.
+3. **Manager review** — the direct manager produces a summary rating.
+
+Ratings follow a five-level scale: Exceptional, Exceeds Expectations, Meets
+Expectations, Needs Improvement, Unsatisfactory.
+
+### 6. Refund Policy (Customer-Facing)
+
+Customers may request a full refund within 30 days of purchase. After 30 days,
+a prorated refund may be offered at the company's discretion. Refund requests
+should be directed to support@acmecorp.example.com and will be processed within
+5–7 business days.
+
+### 7. Data Security
+
+All employees must complete annual security awareness training. Confidential
+data must be encrypted at rest (AES-256) and in transit (TLS 1.2+). USB drives
+and personal cloud storage services are prohibited for transferring company
+data. Violations are subject to disciplinary action up to and including
+termination.
+
+### 8. Code of Conduct
+
+Acme Corp is committed to fostering an inclusive and respectful workplace.
+Harassment, discrimination, and retaliation of any kind are strictly
+prohibited. Employees who witness or experience such behaviour should report it
+to HR or use the anonymous ethics hotline. All reports are investigated
+promptly and treated with confidentiality.
