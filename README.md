@@ -88,33 +88,33 @@ Large language models are powerful but hallucinate when asked about private or d
 
 ## Key Features
 
-| Feature | Description |
-|---------|-------------|
-| 📄 **Multi-format ingestion** | PDF, DOCX, TXT, and Markdown support via LangChain loaders |
-| 🧩 **Recursive text chunking** | Configurable chunk size/overlap with `RecursiveCharacterTextSplitter` |
-| 🧠 **OpenAI embeddings** | `text-embedding-3-small` for high-quality semantic representations |
-| ⚡ **FAISS vector search** | Sub-millisecond approximate nearest neighbour retrieval |
-| 🔗 **LangChain LCEL chain** | Retriever → prompt → LLM → parser pipeline with anti-hallucination prompt |
-| 📊 **Retrieval evaluation** | Hit Rate, MRR metrics + automated chunk-size sweep |
-| 🌐 **FastAPI REST API** | Six production-ready endpoints with OpenAPI docs |
-| 🐳 **Docker container** | Multi-stage build, non-root user, health checks |
-| 📝 **Structured logging** | JSON-formatted logs via `structlog` |
-| ⚙️ **12-factor config** | All settings via environment variables / `.env` file |
+| Feature                        | Description                                                               |
+| ------------------------------ | ------------------------------------------------------------------------- |
+| 📄 **Multi-format ingestion**  | PDF, DOCX, TXT, and Markdown support via LangChain loaders                |
+| 🧩 **Recursive text chunking** | Configurable chunk size/overlap with `RecursiveCharacterTextSplitter`     |
+| 🧠 **OpenAI embeddings**       | `text-embedding-3-small` for high-quality semantic representations        |
+| ⚡ **FAISS vector search**     | Sub-millisecond approximate nearest neighbour retrieval                   |
+| 🔗 **LangChain LCEL chain**    | Retriever → prompt → LLM → parser pipeline with anti-hallucination prompt |
+| 📊 **Retrieval evaluation**    | Hit Rate, MRR metrics + automated chunk-size sweep                        |
+| 🌐 **FastAPI REST API**        | Six production-ready endpoints with OpenAPI docs                          |
+| 🐳 **Docker container**        | Multi-stage build, non-root user, health checks                           |
+| 📝 **Structured logging**      | JSON-formatted logs via `structlog`                                       |
+| ⚙️ **12-factor config**        | All settings via environment variables / `.env` file                      |
 
 ---
 
 ## Tech Stack
 
-| Technology | Role |
-|-----------|------|
-| **Python 3.10+** | Core language |
-| **LangChain** | Orchestration — document loading, chunking, retrieval chain |
-| **OpenAI** | GPT-4o-mini (chat) + text-embedding-3-small (embeddings) |
-| **FAISS** | Vector similarity search (Facebook AI Similarity Search) |
-| **FastAPI** | High-performance async REST framework |
-| **Pydantic v2** | Request/response validation and settings management |
-| **Docker** | Containerisation with multi-stage builds |
-| **structlog** | Structured logging |
+| Technology       | Role                                                        |
+| ---------------- | ----------------------------------------------------------- |
+| **Python 3.10+** | Core language                                               |
+| **LangChain**    | Orchestration — document loading, chunking, retrieval chain |
+| **OpenAI**       | GPT-4o-mini (chat) + text-embedding-3-small (embeddings)    |
+| **FAISS**        | Vector similarity search (Facebook AI Similarity Search)    |
+| **FastAPI**      | High-performance async REST framework                       |
+| **Pydantic v2**  | Request/response validation and settings management         |
+| **Docker**       | Containerisation with multi-stage builds                    |
+| **structlog**    | Structured logging                                          |
 
 ---
 
@@ -169,8 +169,8 @@ rag-based-document-intelligence-system/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/rag-based-document-intelligence-system.git
-cd rag-based-document-intelligence-system
+git clone https://github.com/Vedhkumar/RAG-based-document-intelligence-system.git
+cd RAG-based-document-intelligence-system
 
 # 2. Create and activate a virtual environment
 python -m venv .venv
@@ -310,10 +310,10 @@ curl -X POST http://localhost:8000/evaluate \
 
 The system includes a built-in evaluation framework to measure retrieval quality:
 
-| Metric | Definition | Target |
-|--------|-----------|--------|
-| **Hit Rate (Recall@k)** | Fraction of queries where at least one relevant document appears in top-k | ≥ 0.90 |
-| **MRR (Mean Reciprocal Rank)** | Average of `1/rank` of the first relevant result | ≥ 0.70 |
+| Metric                         | Definition                                                                | Target |
+| ------------------------------ | ------------------------------------------------------------------------- | ------ |
+| **Hit Rate (Recall@k)**        | Fraction of queries where at least one relevant document appears in top-k | ≥ 0.90 |
+| **MRR (Mean Reciprocal Rank)** | Average of `1/rank` of the first relevant result                          | ≥ 0.70 |
 
 ### Running a Chunk-Size Sweep
 
@@ -329,19 +329,19 @@ This iterates over chunk sizes `[256, 512, 768, 1024]` and reports how each conf
 
 All settings are configurable via environment variables or a `.env` file:
 
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `OPENAI_API_KEY` | — | Your OpenAI API key (required) |
-| `OPENAI_CHAT_MODEL` | `gpt-4o-mini` | Chat completion model |
-| `OPENAI_EMBEDDING_MODEL` | `text-embedding-3-small` | Embedding model |
-| `CHUNK_SIZE` | `512` | Characters per chunk |
-| `CHUNK_OVERLAP` | `64` | Overlap between chunks |
-| `RETRIEVAL_TOP_K` | `5` | Number of documents to retrieve |
-| `FAISS_INDEX_DIR` | `./data/faiss_index` | FAISS index persistence path |
-| `UPLOAD_DIR` | `./data/uploads` | Uploaded document storage |
-| `LOG_LEVEL` | `INFO` | Logging verbosity |
-| `HOST` | `0.0.0.0` | Server bind address |
-| `PORT` | `8000` | Server port |
+| Variable                 | Default                  | Description                     |
+| ------------------------ | ------------------------ | ------------------------------- |
+| `OPENAI_API_KEY`         | —                        | Your OpenAI API key (required)  |
+| `OPENAI_CHAT_MODEL`      | `gpt-4o-mini`            | Chat completion model           |
+| `OPENAI_EMBEDDING_MODEL` | `text-embedding-3-small` | Embedding model                 |
+| `CHUNK_SIZE`             | `512`                    | Characters per chunk            |
+| `CHUNK_OVERLAP`          | `64`                     | Overlap between chunks          |
+| `RETRIEVAL_TOP_K`        | `5`                      | Number of documents to retrieve |
+| `FAISS_INDEX_DIR`        | `./data/faiss_index`     | FAISS index persistence path    |
+| `UPLOAD_DIR`             | `./data/uploads`         | Uploaded document storage       |
+| `LOG_LEVEL`              | `INFO`                   | Logging verbosity               |
+| `HOST`                   | `0.0.0.0`                | Server bind address             |
+| `PORT`                   | `8000`                   | Server port                     |
 
 ---
 
@@ -359,6 +359,7 @@ pytest tests/test_evaluation.py -v
 ```
 
 Tests are structured as:
+
 - **Unit tests** — chunker, document loader, evaluation metrics (no API key needed)
 - **Integration tests** — FastAPI endpoints via `httpx` (mock OpenAI, no API key needed)
 
